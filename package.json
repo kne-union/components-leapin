@@ -12,7 +12,8 @@
     "test": "craco test --coverage",
     "eject": "react-scripts eject",
     "prettier": "prettier --config .prettierrc --write '{src/**/*}.{js,jsx,ts,tsx,json,css,scss}'",
-    "lint-staged": "npx lint-staged"
+    "lint-staged": "npx lint-staged",
+    "build:docs": "npm run build-icon && cross-env COMPONENTS_NAME=components-leapin MODULES_DEV_PUBLIC_URL=/components-leapin craco build"
   },
   "husky": {
     "hooks": {
